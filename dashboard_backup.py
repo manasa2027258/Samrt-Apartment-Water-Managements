@@ -16,7 +16,7 @@ create_database()
 # LOAD APARTMENT DATASET
 
 try:
-    df = pd.read_csv("apartment_water_dataset_.csv")
+    df = pd.read_csv("apartment_water_dataset.csv")
     
     
 
