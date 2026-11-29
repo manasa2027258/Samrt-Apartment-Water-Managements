@@ -382,12 +382,12 @@ elif page == "Leak Survey":
 
             # Empty fields are allowed
             save_survey(
-                location,
-                problem,
-                additional_details.strip() or None,
-                survey_date,
-                pipeline.strip() or None,
-                photo_bytes
+                block=location,
+                issue=problem,
+                description=additional_details.strip() or None,
+                date=survey_date,
+                photo=photo_bytes,
+                pipeline_id=pipeline.strip() or None
            
             )
 
