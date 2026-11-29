@@ -302,11 +302,14 @@ if page == "Dashboard":
                         f"Block: {complaint['block']}"
                     )
                     st.write(
-                        f"Pipeline: {complaint['description']}"
+                        f"Pipeline: {complaint['pipeline_id']}"
                     )
                     st.write(
                         f"Problem: {complaint['issue']}"
                     )
+                    st.write(
+                        f"Description: {complaint['description']}"
+                    )    
 
         else:
             st.success("No active leakage alerts.")    
