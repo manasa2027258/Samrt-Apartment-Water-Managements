@@ -302,10 +302,10 @@ if page == "Dashboard":
                         f"Block: {complaint['block']}"
                     )
                     st.write(
-                        f"Pipeline: {complaint['issue']}"
+                        f"Pipeline: {complaint['description']}"
                     )
                     st.write(
-                        f"Problem: {complaint['description']}"
+                        f"Problem: {complaint['issue']}"
                     )
 
         else:
